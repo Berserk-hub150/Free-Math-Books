@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Math Books</title>
+<style>
+*{box-sizing:border-box}body{--ink:#174875;background:#faf8f1;color:#232621;margin:0 auto;padding:4vw;max-width:1220px;font:17px/1.5 system-ui}header{border-top:6px solid var(--ink);padding:22px 0}small,em,output{font:600 13px/1.5 monospace;color:var(--ink)}small{text-transform:uppercase;letter-spacing:.08em}h1,h2{font:normal clamp(40px,7vw,86px)/1.02 Georgia;letter-spacing:-.04em;margin:20px 0;color:var(--ink)}h2{font-size:29px;letter-spacing:-.025em;margin:12px 0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}p{max-width:68ch}aside{background:#eeeade;padding:18px;border-left:4px solid var(--ink)}input{font:inherit;width:min(100%,520px);border:1px solid var(--ink);padding:13px;background:transparent;margin:24px 12px 24px 0}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:26px}article{border-top:1px solid var(--ink);padding:15px 0}article p{font-size:16px}
+</style>
+<header><small>Reading room &nbsp; / &nbsp; Prerequisites</small><h1>Free Math Books</h1><p>A study sequence from functions to proofs, vector spaces and probability.</p></header>
+<aside><strong>Reading route</strong> &nbsp; For a proof-based route, begin with Discrete Mathematics, practice row reduction with Hefferon, then study linear maps with Axler.</aside>
+<input type="search" aria-label="Search catalog" placeholder="Search title, topic, source or note"><output aria-live="polite"></output>
+<main><article><small>01 / Calculus</small><h2><a href="https://openstax.org/details/books/precalculus-2e">Precalculus 2e</a></h2><em>OpenStax</em><p>Review functions and trigonometry before limits.</p></article><article><small>02 / Calculus</small><h2><a href="https://openstax.org/details/books/calculus-volume-1">Calculus Volume 1</a></h2><em>OpenStax</em><p>Start derivatives after reviewing graphs and slopes.</p></article><article><small>03 / Calculus</small><h2><a href="https://openstax.org/details/books/calculus-volume-2">Calculus Volume 2</a></h2><em>OpenStax</em><p>Use integration techniques to tackle improper integrals.</p></article><article><small>04 / Calculus</small><h2><a href="https://openstax.org/details/books/calculus-volume-3">Calculus Volume 3</a></h2><em>OpenStax</em><p>Extend differentiation to functions of several variables.</p></article><article><small>05 / Calculus</small><h2><a href="https://www.apexcalculus.com/">APEX Calculus</a></h2><em>Gregory Hartman et al.</em><p>Use a second set of worked examples for difficult integrals.</p></article><article><small>06 / Proof and structure</small><h2><a href="https://discrete.openmathbooks.org/dmoi4.html">Discrete Mathematics: An Open Introduction</a></h2><em>Oscar Levin</em><p>Practice induction and graph arguments with little calculus.</p></article><article><small>07 / Proof and structure</small><h2><a href="https://hefferon.net/linearalgebra/">Linear Algebra</a></h2><em>Jim Hefferon</em><p>Move from solving systems to reasoning about bases.</p></article><article><small>08 / Proof and structure</small><h2><a href="https://linear.axler.net/">Linear Algebra Done Right</a></h2><em>Sheldon Axler</em><p>Study operators after a first course in linear algebra.</p></article><article><small>09 / Chance</small><h2><a href="https://www.openintro.org/book/os/">OpenIntro Statistics</a></h2><em>OpenIntro</em><p>Practice inference with real datasets and basic algebra.</p></article><article><small>10 / Chance</small><h2><a href="https://www.probabilitycourse.com/">Introduction to Probability, Statistics, and Random Processes</a></h2><em>Hossein Pishro-Nik</em><p>Use calculus to work with continuous distributions.</p></article></main>
+<footer>Follow each source for access and reuse terms.</footer>
+<script>
+const input=document.querySelector('input'), cards=[...document.querySelectorAll('article')];
+function filter(){
+ const words=input.value.toLowerCase().trim().split(/\s+/);
+ let n=0;
+ for(const card of cards){
+   card.hidden=!words.every(w=>card.textContent.toLowerCase().includes(w));
+   if(!card.hidden)n++;
+ }
+ document.querySelector('output').textContent=n?n+' of '+cards.length:'No matches. Try fewer words.';
+}
+input.oninput=filter;
+filter();
+</script></html>

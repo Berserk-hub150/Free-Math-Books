@@ -1,0 +1,79 @@
+{
+  "title": "Free Math Books",
+  "intro": "A study sequence from functions to proofs, vector spaces and probability.",
+  "route": "For a proof-based route, begin with Discrete Mathematics, practice row reduction with Hefferon, then study linear maps with Axler.",
+  "section": "Prerequisites",
+  "color": "#174875",
+  "books": [
+    {
+      "topic": "Calculus",
+      "title": "Precalculus 2e",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/precalculus-2e",
+      "note": "Review functions and trigonometry before limits."
+    },
+    {
+      "topic": "Calculus",
+      "title": "Calculus Volume 1",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/calculus-volume-1",
+      "note": "Start derivatives after reviewing graphs and slopes."
+    },
+    {
+      "topic": "Calculus",
+      "title": "Calculus Volume 2",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/calculus-volume-2",
+      "note": "Use integration techniques to tackle improper integrals."
+    },
+    {
+      "topic": "Calculus",
+      "title": "Calculus Volume 3",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/calculus-volume-3",
+      "note": "Extend differentiation to functions of several variables."
+    },
+    {
+      "topic": "Calculus",
+      "title": "APEX Calculus",
+      "source": "Gregory Hartman et al.",
+      "url": "https://www.apexcalculus.com/",
+      "note": "Use a second set of worked examples for difficult integrals."
+    },
+    {
+      "topic": "Proof and structure",
+      "title": "Discrete Mathematics: An Open Introduction",
+      "source": "Oscar Levin",
+      "url": "https://discrete.openmathbooks.org/dmoi4.html",
+      "note": "Practice induction and graph arguments with little calculus."
+    },
+    {
+      "topic": "Proof and structure",
+      "title": "Linear Algebra",
+      "source": "Jim Hefferon",
+      "url": "https://hefferon.net/linearalgebra/",
+      "note": "Move from solving systems to reasoning about bases."
+    },
+    {
+      "topic": "Proof and structure",
+      "title": "Linear Algebra Done Right",
+      "source": "Sheldon Axler",
+      "url": "https://linear.axler.net/",
+      "note": "Study operators after a first course in linear algebra."
+    },
+    {
+      "topic": "Chance",
+      "title": "OpenIntro Statistics",
+      "source": "OpenIntro",
+      "url": "https://www.openintro.org/book/os/",
+      "note": "Practice inference with real datasets and basic algebra."
+    },
+    {
+      "topic": "Chance",
+      "title": "Introduction to Probability, Statistics, and Random Processes",
+      "source": "Hossein Pishro-Nik",
+      "url": "https://www.probabilitycourse.com/",
+      "note": "Use calculus to work with continuous distributions."
+    }
+  ]
+}
